@@ -1,0 +1,1737 @@
+{
+  "site": "https://herbalove.co.id",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/author/falasik/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/belanja/page/1/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/cart/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/tips/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/cdn-cgi/l/email-protection/",
+      "score": 48,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "robots_txt",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/my-account/",
+      "score": 70,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/my-account/lost-password/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/olahan/air/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/olahan/lain/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/olahan/minyak/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/olahan/minyak/page/1/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/olahan/minyak/page/2/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/almond-oil-untuk-rambut/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/bahaya-minyak-lintah-menurut-dokter/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/bahaya-minyak-lintah/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-cocoa-butter/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-minyak-bulus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-minyak-jarak-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-minyak-kelapa/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-minyak-kemiri-bakar/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-minyak-kemiri-untuk-alis/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-minyak-kemiri-untuk-rambut-bayi/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-rose-water/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-membuat-vco/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-pakai-minyak-kemiri/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cara-pemakaian-minyak-kayu-balitung/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/ciri-ciri-minyak-jarak-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/ciri-minyak-balitung-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/cocoa-butter-vegan/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/coconut-oil/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/deodorant-alami/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/deodorant-halal/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/deodorant-herbal/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/deodorant-organik/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/efek-sabun-bulus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/efek-samping-minyak-bulus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/fakta-sabun-bulus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/gliserin-nabati/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/gliserin-untuk-bibir/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/gliserin-untuk-wajah/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-gliserin-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-minyak-almond/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-minyak-bulus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-minyak-jarak-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-minyak-jarak/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-minyak-kayu-balitung-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/harga-minyak-kelapa/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/hasil-minyak-lintah-papua-berapa-hari/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jenis-minyak-zaitun-untuk-rambut/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jenis-minyak-zaitun-untuk-wajah/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-almond-oil-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-cocoa-butter/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-minyak-jarak-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-minyak-kemiri-asli/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-minyak-kemiri-bakar-asli/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-rose-water/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/jual-sweet-almond-oil/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/kalori-minyak-goreng/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/kemiri-sangrai-adalah/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/khasiat-minyak-bulus-untuk-payudara/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/khasiat-minyak-kemiri-bakar/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-cocoa-butter/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-gliserin-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-but-but-untuk-wajah/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-but-but-untuk-wasir/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-jarak-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-kayu-ulin/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-kelapa-untuk-rambut/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-kemiri-bakar/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-kemiri-untuk-bulu-mata/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-lintah-menurut-kedokteran/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-minyak-zaitun/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/manfaat-sabun-bulus-cair/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/merk-minyak-jarak-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/merk-minyak-kelapa/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/merk-minyak-zaitun-asli-arab/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-almond-manis/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-almond-untuk-kulit/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-bulus-untuk-pria/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-but-but-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-but-but-untuk-bisul/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-but-but-untuk-gatal/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-but-but-untuk-luka/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-jarak-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-jarak-untuk-alis/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-jarak-untuk-rambut/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kanola/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung-adalah/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung-asli-dan-palsu/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung-balikpapan/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung-di-apotik/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung-original/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kayu-balitung/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kelapa-goreng/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kelapa-murni/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-asli-untuk-rambut/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-bakar-asli/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-bakar-untuk-rambut/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-bayi/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-fora/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-review/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-untuk-bayi/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-kemiri-untuk-brewok/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-lintah-asli/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-lintah-cara-pakai/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-lintah-daun-bungkus/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-lintah-kalimantan/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-lintah-ori/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-lintah-papua-asli-dan-palsu/",
+      "score": 54,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-masak-zaitun/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-ulin-herbal/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-zaitun-asli/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-zaitun-untuk-rambut/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/minyak-zaitun-untuk-wajah/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/pengalaman-pakai-minyak-balitung/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/perbedaan-sabun-bulus-asli-dan-palsu/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/pohon-kayu-balitung/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/produk-air-mawar-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/produk-minyak-kelapa/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/pure-rose-water-spray/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/review-deodorant-yang-bagus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/review-minyak-ulin/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/rose-water-terbaik/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/rose-water/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-asli/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-cair/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-dan-manfaatnya/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-halal/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-herbal/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-hitam/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-untuk-gatal/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sabun-bulus-untuk-ibu-hamil/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sari-ulin-herbal/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/sari-ulin/",
+      "score": 58,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/testimoni-minyak-bulus/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/testimoni-pemakai-minyak-kayu-balitung/",
+      "score": 61,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/product-tag/vegetable-glycerin/",
+      "score": 65,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "word_count",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/wp-admin/",
+      "score": 68,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    }
+  ]
+}
